@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python / Backend & MCP
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+backend/eval_report.json
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+
+# Additional secret and local database protection
+.env.*
+!.env.example
+!**/.env.example
+*.sqlite
+*.sqlite3
+*.db-*
+
+# MCP virtual environment
+mcp-server/.venv/
