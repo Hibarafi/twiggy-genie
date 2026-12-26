@@ -147,3 +147,4 @@ npm run lint
 
 - Live Gemini evaluation requires setting a valid `GEMINI_API_KEY` in `backend/.env` (the verified 40-intent run above used `--mode dry-run` because no API key is configured in the local `.env`).
 - Order status progression uses an in-memory `asyncio` task simulator; in multi-worker production deployments, replace it with a persistent job queue or webhook listener.
+=======
